@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial,sans-serif;   
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgb(108, 9, 166);
+    color:white
+}
+
+header{
+    font-size: 24px;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    transition:0.3s;
+}
+
+nav a:hover {
+color: #38bdf8;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 40px;
+    background-color: #f1f5f9;
+}
+
+
+.text{
+    max-width: 500px;
+}
+
+.text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.text p {
+    font-size: 18px;
+    color: #334155;
+}
+
+.image img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.tech-grid{
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 30px;
+}
+
+.tech-card{
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 16px;
+    trastransition: 0.3s;
+}
+.tech-card img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.tech-card p {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    background: #e2e8f0;
+}
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
